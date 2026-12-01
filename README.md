@@ -22,7 +22,7 @@
 
 ### 🎮 Projets phares / Featured Projects
 
-* **Harmony World** — Projet principal d'aventure et d'exploration en 2D développé en C++ avec **SFML** *(Prototype "Harmony World Mini" jouable sur [afendar.itch.io](https://itch.io))*. / *Main 2D adventure and exploration game built in C++ with SFML.*
+* **Harmony World** — Projet principal d'aventure et d'exploration en 2D développé en C++ avec **SFML** *(Prototype "Harmony World Mini" jouable sur [afendar.itch.io](https://afendar.itch.io))*. / *Main 2D adventure and exploration game built in C++ with SFML.*
 * **Jeux de Game Jam / Game Jam Entries** — *Story Into Jungle*, *Mutashift*, *FearOverTheCity*...
 * **Open Source & Outils / Tools** — Développement de bibliothèques personnelles (notamment autour de **SDL2**) et partage de code sur GitHub. / *Custom libraries (around SDL2) and open-source tools.*
 
@@ -31,25 +31,33 @@
 ### 🛠️ Stack Technique / Tech Stack
 
 **Web & E-commerce :**  
-![PrestaShop](https://shields.io)
-![Symfony](https://shields.io)
-![Laravel](https://shields.io)
-![Vue.js](https://shields.io)
-![Angular](https://shields.io)
-![PHP](https://shields.io)
-![JavaScript](https://shields.io)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white)
+![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
+![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
+![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white)
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) 
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white) 
+![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
+![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) 
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
 **Game Dev & Software :**  
-![C++](https://shields.io)
-![Python](https://shields.io)
-![Java](https://shields.io)
-![SFML](https://shields.io)
-![SDL2](https://shields.io)
+![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) 
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
+![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) 
+![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge) 
+![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) 
+![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) 
 
 ---
 
 ### 📊 Statistiques GitHub / GitHub Stats
 
-![Afendar GitHub Stats](https://vercel.app)
+![](https://github-readme-stats.shion.dev/api?username=Afendar&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Afendar&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Afendar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-![Top Languages](https://vercel.app)
