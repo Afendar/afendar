@@ -3,7 +3,7 @@
 💻 **Développeur Web & Web Mobile** (spécialisé e-commerce) le jour / *Web & E-commerce Developer by day*  
 🎮 **Créateur de jeux vidéo indépendants** la nuit / *Indie Game Developer by night*
 
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Afendar_) 
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Af3ndar) 
 [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/afendar) 
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Afendar_) 
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@afendar5670) 
