@@ -3,9 +3,10 @@
 💻 **Développeur Web & Web Mobile** (spécialisé e-commerce) le jour / *Web & E-commerce Developer by day*  
 🎮 **Créateur de jeux vidéo indépendants** la nuit / *Indie Game Developer by night*
 
-[![Itch.io](https://shields.io)](https://itch.io)
-[![X](https://shields.io)](https://x.com_)
-[![Facebook](https://shields.io)](https://facebook.com)
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Afendar_) 
+[![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/afendar) 
+[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Af3ndar) 
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@UCet6jsjaOW5rHobX_a7qAOg) 
 
 ---
 
